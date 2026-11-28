@@ -44,7 +44,7 @@
 
     <main class="container policy-content">
         <h1>Privacy Policy</h1>
-        <p><strong>Effective date:</strong> 2026-10-03<br>
+        <p><strong>Effective date:</strong> 2026-11-28<br>
             <strong>App:</strong> Bitcoin Tracker<br>
             <strong>Contact:</strong> proventuspro@protonmail.com
         </p>
@@ -63,6 +63,11 @@
                 their balances and transactions at public block explorers (Blockstream and mempool.space). The
                 extended key itself is never sent anywhere. Extended public keys can only view a wallet, never spend
                 from it, and the app rejects private keys.</li>
+            <li>Files you import, such as a CSV export from an exchange or a wallet. They are read on your device and
+                their rows become portfolio entries stored on your device. The file is not sent anywhere.</li>
+            <li>Backup files you create in Settings. The app writes the backup on your device and you choose where to
+                save it (for example iCloud Drive or Files). That service stores it under its own terms. We never
+                receive it.</li>
             <li>App preferences (currency, display settings, feature toggles).</li>
         </ul>
 
@@ -88,8 +93,8 @@
             Pro:</p>
         <ul>
             <li>Your price alerts (direction, target price, currency, on/off state).</li>
-            <li>The kind and threshold of each indicator alert (24h move, Mayer Multiple, fee rate or Hash Ribbons).
-            </li>
+            <li>The kind and threshold of each indicator alert (24h move, Mayer Multiple, power-law fair value, fee
+                rate or Hash Ribbons).</li>
             <li>Your daily brief and weekly recap settings (on/off, delivery time, time zone, currency).</li>
             <li>A push notification token, a random install identifier created by the app, and the anonymous
                 RevenueCat app user identifier used to confirm your subscription.</li>
@@ -99,6 +104,9 @@
                 the next few unused receive addresses, plus the wallet's name and the total amount ever received by
                 those addresses. The extended public key itself is never sent. They are deleted when you turn the
                 alert off.</li>
+            <li>Only if you turn on Whale Watch alerts: which listed wallets and companies you follow, and for an
+                address you add yourself, that address, the label you gave it and the smallest move worth an alert.
+                They are deleted when you turn the alert off or remove the address.</li>
         </ul>
         <p>Portfolio transactions, extended public keys and balances are never sent to the alerts server, and wallet
             addresses only as described above when you turn on payment alerts. Notifications are delivered through Expo's push service and Apple Push Notification service, which
@@ -108,6 +116,27 @@
         <p>The app requests public market and blockchain-related data from third-party endpoints (for example, pricing
             and network statistics providers). Those providers may receive your IP address and standard request
             metadata.</p>
+
+        <h3>2.6 Exchange connections (Hodler Pro)</h3>
+        <p>You can connect an exchange account (Bare Bitcoin, Firi, Binance, Coinbase or Kraken) so the app imports
+            your bitcoin history. For this you paste an API key that you create at the exchange.</p>
+        <ul>
+            <li>The key is stored in the iOS Keychain on your device. It is sent only to that exchange's own API, over
+                HTTPS, and never to us, the alerts server or anyone else.</li>
+            <li>The app only reads: your bitcoin buys and sales, and for Firi, Binance, Coinbase and Kraken your
+                bitcoin withdrawals and deposits, so coins you move to your own wallet are not counted twice. It cannot
+                trade or withdraw. Create the key with read-only permissions, and never turn on trading or withdrawals
+                for it.</li>
+            <li>What the exchange returns is stored on your device as portfolio entries.</li>
+            <li>The exchange receives your IP address and standard request metadata, and handles them under its own
+                privacy policy.</li>
+            <li>Removing the connection deletes the key from the Keychain. You can also choose to delete the entries
+                it added.</li>
+        </ul>
+
+        <h3>2.7 Apple Intelligence</h3>
+        <p>On devices that support it, "Today in brief" and the Ask sheet are written by Apple's on-device model. The
+            market and portfolio figures they use are processed on your device and are not sent to us.</p>
 
         <h2>3. How We Use Data</h2>
         <p>We use data to:</p>
@@ -126,6 +155,8 @@
         <h2>5. Data Storage and Retention</h2>
         <ul>
             <li>Portfolio data, wallet addresses and extended public keys are stored only on your device.</li>
+            <li>Exchange API keys are stored in the iOS Keychain on your device until you remove the connection or
+                delete the app.</li>
             <li>Alert data is stored on your device. With notifications allowed, your alerts (and, for Hodler Pro,
                 daily brief and weekly recap settings) are also stored on the alerts server. They are deleted when you
                 delete or turn off all of them, when the push token stops working (for example after you uninstall the
@@ -145,6 +176,8 @@
                 weekly recap and indicator alerts).</li>
             <li><strong>Expo</strong> and <strong>Apple Push Notification service</strong> (deliver push
                 notifications).</li>
+            <li><strong>Exchanges you connect</strong> (Bare Bitcoin, Firi, Binance, Coinbase or Kraken). The app calls
+                them directly from your device with your API key. We are not in between.</li>
             <li><strong>Market/network data providers</strong> used by the app (for example CoinGecko, Coinbase,
                 Yahoo Finance, Blockstream and mempool.space). They receive requests for public data, not your
                 portfolio.</li>
@@ -157,7 +190,8 @@
             <li>Delete local app data from in-app settings (where available) or by uninstalling the app.</li>
             <li>Disable notifications at the OS level.</li>
             <li>Stop server-side alerts by turning off alerts, the Daily Market Brief, the Weekly Recap, transaction
-                alerts and wallet payment alerts in the app.</li>
+                alerts, wallet payment alerts and Whale Watch alerts in the app.</li>
+            <li>Remove an exchange connection at any time, and delete or revoke its API key at the exchange.</li>
             <li>Manage subscriptions in your Apple ID subscription settings.</li>
         </ul>
 

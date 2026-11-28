@@ -1,6 +1,6 @@
 # Terms of Service
 
-**Effective date:** 2026-09-27  
+**Effective date:** 2026-11-28  
 **App:** Bitcoin Tracker  
 **Contact:** proventuspro@protonmail.com
 
@@ -12,13 +12,15 @@ You must be at least the age of majority in your jurisdiction (or have required 
 
 ## 3. Description of Service
 Bitcoin Tracker provides tools such as Bitcoin price tracking, analytics, alerts, and portfolio tracking.  
-The App does not execute trades, hold custody of assets, or provide brokerage services.
+The App does not execute trades, hold custody of assets, or provide brokerage services. It is watch-only: it never asks for a seed phrase or private key, and it cannot move your bitcoin.
 
 ## 4. No Financial, Investment, or Tax Advice
 All information in the App is for informational purposes only and is not financial, investment, legal, or tax advice.  
 You are solely responsible for your investment and financial decisions.
 
 Valuation models (such as power-law fair value, Mayer Multiple and Pi Cycle) are historical models, not predictions. Realized gains and tax reports are estimates based on the transactions you enter and the cost basis method you choose. Check them with a qualified tax professional before filing.
+
+Transactions imported from a file or an exchange, and moves the App recognises between your own wallets and exchanges, are matched automatically and can be incomplete or wrong. Review them before relying on them.
 
 ## 5. Accounts and Access
 The App may operate without a traditional account. Subscription status and entitlements may be managed through platform and infrastructure providers (for example, Apple and RevenueCat).
@@ -27,6 +29,8 @@ You are responsible for:
 - Keeping your device secure.
 - Keeping your platform account credentials secure.
 - All activity on your device and platform account.
+
+If you connect an exchange, you create the API key at that exchange and choose its permissions. Give it read-only access only. You are responsible for the key and for revoking it at the exchange when you no longer use it. Your use of the exchange stays governed by the exchange's own terms.
 
 ## 6. Subscriptions, Billing, and Trials
 Some features require a paid subscription ("HODLER PRO") or one-time purchase.
