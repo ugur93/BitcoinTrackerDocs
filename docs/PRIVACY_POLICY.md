@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Effective date:** 2026-11-28  
+**Effective date:** 2026-12-13  
 **App:** Bitcoin Tracker  
 **Contact:** proventuspro@protonmail.com
 
@@ -13,10 +13,13 @@ This Privacy Policy explains how Bitcoin Tracker ("we", "our", "us") handles inf
 - Wallet addresses and extended public keys (xpub, ypub, zpub) you choose to track. Extended public keys are stored only on your device. The app derives the wallet's addresses on the device and looks up their balances and transactions at public block explorers (Blockstream and mempool.space). The extended key itself is never sent anywhere. Extended public keys can only view a wallet, never spend from it, and the app rejects private keys.
 - Files you import, such as a CSV export from an exchange or a wallet. They are read on your device and their rows become portfolio entries stored on your device. The file is not sent anywhere.
 - Backup files you create in Settings. The app writes the backup on your device and you choose where to save it (for example iCloud Drive or Files). That service stores it under its own terms. We never receive it.
-- App preferences (currency, display settings, feature toggles).
+- App preferences (currency, display settings, saved chart views, feature toggles).
+- Sample portfolio / practice mode runs strictly in memory with fictional data and is never saved to your real portfolio, exported, or sent anywhere.
 
 ### 2.2 Data from device/app usage
 - Notification permission status and local notification settings.
+- Anonymous paywall interaction events (a random visit identifier, which screen opened the offer, plan selected, app version, and locale) sent to our Cloudflare server and retained for up to 180 days to understand offer usability. They are never linked to your portfolio, wallets, balances, or account.
+- If you start a background Live Activity session on iOS, a temporary ActivityKit push token is sent to our Cloudflare server so Apple Push Notification service can refresh your Lock Screen / Dynamic Island display until the session ends.
 - App diagnostics needed for core functionality (when available from platform APIs).
 
 ### 2.3 Subscription and purchase data
