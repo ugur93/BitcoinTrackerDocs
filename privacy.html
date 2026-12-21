@@ -44,7 +44,7 @@
 
     <main class="container policy-content">
         <h1>Privacy Policy</h1>
-        <p><strong>Effective date:</strong> 2026-12-13<br>
+        <p><strong>Effective date:</strong> 2026-12-20<br>
             <strong>App:</strong> Bitcoin Tracker<br>
             <strong>Contact:</strong> proventuspro@protonmail.com
         </p>
@@ -86,7 +86,7 @@
         </ul>
 
         <h3>2.3 Subscription and purchase data</h3>
-        <p>If you use paid features, subscription and entitlement events are processed via Apple and RevenueCat (our
+        <p>If you use paid features, subscription and entitlement events are processed via Apple (App Store) or Google (Google Play) and RevenueCat (our
             subscription infrastructure provider), such as:</p>
         <ul>
             <li>Product identifiers.</li>
@@ -117,7 +117,7 @@
                 They are deleted when you turn the alert off or remove the address.</li>
         </ul>
         <p>Portfolio transactions, extended public keys and balances are never sent to the alerts server, and wallet
-            addresses only as described above when you turn on payment alerts. Notifications are delivered through Expo's push service and Apple Push Notification service, which
+            addresses only as described above when you turn on payment alerts. Notifications are delivered through Expo's push service and Apple Push Notification service (iOS) or Firebase Cloud Messaging (Android), which
             receive the push token and the notification text.</p>
 
         <h3>2.5 Market/network data</h3>
@@ -129,7 +129,7 @@
         <p>You can connect an exchange account (Bare Bitcoin, Firi, Binance, Coinbase or Kraken) so the app imports
             your bitcoin history. For this you paste an API key that you create at the exchange.</p>
         <ul>
-            <li>The key is stored in the iOS Keychain on your device. It is sent only to that exchange's own API, over
+            <li>The key is stored in the iOS Keychain or Android Keystore-protected storage on your device. It is sent only to that exchange's own API, over
                 HTTPS, and never to us, the alerts server or anyone else.</li>
             <li>The app only reads: your bitcoin buys and sales, and for Firi, Binance, Coinbase and Kraken your
                 bitcoin withdrawals and deposits, so coins you move to your own wallet are not counted twice. It cannot
@@ -163,7 +163,7 @@
         <h2>5. Data Storage and Retention</h2>
         <ul>
             <li>Portfolio data, wallet addresses and extended public keys are stored only on your device.</li>
-            <li>Exchange API keys are stored in the iOS Keychain on your device until you remove the connection or
+            <li>Exchange API keys are stored in the iOS Keychain or Android Keystore-protected storage on your device until you remove the connection or
                 delete the app.</li>
             <li>Alert data is stored on your device. With notifications allowed, your alerts (and, for Hodler Pro,
                 daily brief and weekly recap settings) are also stored on the alerts server. They are deleted when you
@@ -171,7 +171,7 @@
                 app), or, for Pro-only items, when your subscription lapses. Records of
                 fired alerts are kept for up to 30 days.</li>
             <li>Tax reports (CSV/PDF) are generated on your device and only leave it if you choose to share them.</li>
-            <li>Subscription entitlement data is managed by Apple/RevenueCat as required for purchases.</li>
+            <li>Subscription entitlement data is managed by Apple or Google and RevenueCat as required for purchases.</li>
             <li>Retention duration depends on your device state, app uninstall, and provider retention policies.</li>
         </ul>
 
@@ -179,11 +179,11 @@
         <p>We may share limited data with service providers strictly to operate the app:</p>
         <ul>
             <li><strong>RevenueCat</strong> (subscription management).</li>
-            <li><strong>Apple</strong> (in-app purchase processing).</li>
+            <li><strong>Apple</strong> and <strong>Google</strong> (in-app purchase processing through the App Store and Google Play).</li>
             <li><strong>Cloudflare</strong> (hosts the alerts server for price alerts and the Hodler Pro daily brief,
                 weekly recap and indicator alerts).</li>
-            <li><strong>Expo</strong> and <strong>Apple Push Notification service</strong> (deliver push
-                notifications).</li>
+            <li><strong>Expo</strong>, <strong>Apple Push Notification service</strong> and <strong>Firebase Cloud
+                Messaging</strong> (deliver push notifications).</li>
             <li><strong>Exchanges you connect</strong> (Bare Bitcoin, Firi, Binance, Coinbase or Kraken). The app calls
                 them directly from your device with your API key. We are not in between.</li>
             <li><strong>Market/network data providers</strong> used by the app (for example CoinGecko, Coinbase,
@@ -200,7 +200,7 @@
             <li>Stop server-side alerts by turning off alerts, the Daily Market Brief, the Weekly Recap, transaction
                 alerts, wallet payment alerts and Whale Watch alerts in the app.</li>
             <li>Remove an exchange connection at any time, and delete or revoke its API key at the exchange.</li>
-            <li>Manage subscriptions in your Apple ID subscription settings.</li>
+            <li>Manage subscriptions in your Apple ID subscription settings (iOS) or in Google Play → Payments &amp; subscriptions (Android).</li>
         </ul>
 
         <h2>8. Children</h2>
