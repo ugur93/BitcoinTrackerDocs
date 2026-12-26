@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bitcoin Takip: Maliyet ve Kâr/Zarar Nasıl Hesaplanır?</title>
+    <meta name="description" content="Bitcoin kâr ve zararınızı doğru hesaplayın: ortalama maliyet, FIFO, komisyonlar ve TL kuru, örnek hesaplama ile. Bitcoin takibini kolaylaştırın.">
+    <link rel="canonical" href="https://ugur93.github.io/BitcoinTrackerDocs/bitcoin-kar-zarar-hesaplama.html">
+    <meta name="apple-itunes-app" content="app-id=6759337610">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="tr_TR">
+    <meta property="og:site_name" content="Bitcoin Tracker">
+    <meta property="og:title" content="Bitcoin Takip: Maliyet ve Kâr/Zarar Nasıl Hesaplanır?">
+    <meta property="og:description" content="Bitcoin kâr ve zararınızı doğru hesaplayın: ortalama maliyet, FIFO, komisyonlar ve TL kuru, örnek hesaplama ile. Bitcoin takibini kolaylaştırın.">
+    <meta property="og:url" content="https://ugur93.github.io/BitcoinTrackerDocs/bitcoin-kar-zarar-hesaplama.html">
+    <meta property="og:image" content="https://ugur93.github.io/BitcoinTrackerDocs/img/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Bitcoin Takip: Maliyet ve Kâr/Zarar Nasıl Hesaplanır?">
+    <meta name="twitter:description" content="Bitcoin kâr ve zararınızı doğru hesaplayın: ortalama maliyet, FIFO, komisyonlar ve TL kuru, örnek hesaplama ile. Bitcoin takibini kolaylaştırın.">
+    <meta name="twitter:image" content="https://ugur93.github.io/BitcoinTrackerDocs/img/og-image.png">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="img/favicon-64.png">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Bitcoin Takip: Maliyet ve Kâr/Zarar Nasıl Hesaplanır?", "description": "Bitcoin kâr ve zararınızı doğru hesaplayın: ortalama maliyet, FIFO, komisyonlar ve TL kuru, örnek hesaplama ile. Bitcoin takibini kolaylaştırın.", "url": "https://ugur93.github.io/BitcoinTrackerDocs/bitcoin-kar-zarar-hesaplama.html", "inLanguage": "tr", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "publisher": {"@type": "Organization", "name": "Bitcoin Tracker"}}</script>
+</head>
+
+<body>
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">₿</span> Bitcoin Tracker
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Ana sayfa</a></li>
+                    <li><a href="guides.html" class="active">Rehberler</a></li>
+                    <li><a href="privacy.html">Gizlilik</a></li>
+                    <li><a href="terms.html">Koşullar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container policy-content guide-content">
+        <h1>Bitcoin takip: maliyet ve kâr/zarar nasıl hesaplanır?</h1>
+        <p class="lead">Farklı tarihlerde, farklı fiyatlardan bitcoin aldıysanız gerçek kârınızı borsadaki bakiyeden
+            göremezsiniz. Bunun için her alımın tutarını ve komisyonunu bilmeniz gerekir.</p>
+
+        <h2>Temel hesap</h2>
+        <ul>
+            <li><strong>Maliyet</strong> = ödediğiniz tutar + alım komisyonu</li>
+            <li><strong>Gerçekleşen kâr</strong> = satıştan elinize geçen tutar − satılan bitcoinin maliyeti</li>
+            <li><strong>Gerçekleşmemiş kâr</strong> = elinizdeki bitcoinin bugünkü değeri − maliyeti</li>
+        </ul>
+
+        <h2>Örnek: iki alım, bir satış</h2>
+        <div class="calc">
+            <ul>
+                <li>1. alım: 0,01 BTC için 40.000 TL + 100 TL komisyon = 40.100 TL</li>
+                <li>2. alım: 0,01 BTC için 50.000 TL + 100 TL komisyon = 50.100 TL</li>
+                <li>Satış: 0,01 BTC, 60.000 TL − 100 TL komisyon = 59.900 TL</li>
+            </ul>
+            <p><strong>FIFO</strong> (ilk giren ilk çıkar) ile ilk alım satılmış sayılır: 59.900 − 40.100 =
+                <strong>19.800 TL kâr</strong>.</p>
+            <p><strong>Ortalama maliyet</strong> ile 0,01 BTC'nin maliyeti 45.100 TL'dir: 59.900 − 45.100 =
+                <strong>14.800 TL kâr</strong>.</p>
+        </div>
+        <p>İki sonuç da doğrudur. Fark, kalan bitcoinin maliyetinde durur. Önemli olan tek bir yöntem seçip hep aynı
+            yöntemi kullanmaktır.</p>
+
+        <h2>Sık yapılan hatalar</h2>
+        <ul>
+            <li><strong>Komisyonları unutmak.</strong> Küçük ve sık alımlarda toplam maliyeti belirgin biçimde artırır.</li>
+            <li><strong>Transferi satış saymak.</strong> Borsadan kendi cüzdanınıza gönderdiğiniz bitcoin hâlâ sizindir.</li>
+            <li><strong>Bugünkü kuru kullanmak.</strong> Dolarla yaptığınız alımın TL maliyeti, alım günündeki kurla
+                hesaplanır.</li>
+            <li><strong>Yalnızca son yıla bakmak.</strong> Doğru maliyet için ilk alımdan itibaren tüm geçmiş gerekir.</li>
+        </ul>
+
+        <h2>Bitcoin Tracker ile takip</h2>
+        <ol>
+            <li>Portföy'ü açın. Alımlarınızı elle ekleyin ya da Binance, Coinbase veya Kraken gibi bir borsanın CSV
+                dosyasını içe aktarın.</li>
+            <li>Donanım cüzdanınız varsa adresini veya xpub anahtarını ekleyin. Uygulama yalnızca izler, bitcoininizi
+                harcayamaz.</li>
+            <li>Para birimi olarak TL'yi seçin. Dolarla yapılan alımlar, o günün kuruyla TL'ye çevrilir.</li>
+            <li>İsterseniz fiyat uyarısı kurun. Üç aktif uyarı ücretsizdir.</li>
+        </ol>
+        <p>Varsayılan yöntem FIFO'dur. LIFO, HIFO veya ortalama maliyete geçmek için Hodler Pro gerekir.</p>
+
+        <div class="app-cta">
+            <img class="app-icon" src="img/icon-256.png" alt="" width="64" height="64">
+            <p>Bitcoin Tracker canlı fiyatı, uyarıları ve gerçek maliyetinizi tek yerde gösterir. Yalnızca Bitcoin, hesap açmak yok, portföyünüz cihazınızda kalır.</p>
+            <a class="store-badge" href="https://apps.apple.com/tr/app/id6759337610"><img src="img/app-store-badge.svg" alt="App Store'dan indirin"></a>
+        </div>
+
+        <p><small>Bu rehber kâr ve zararın nasıl hesaplandığını anlatır, vergi veya yatırım tavsiyesi değildir. Vergi
+            yükümlülüğünüz için mali müşavirinize danışın.</small></p>
+
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="copyright">
+                &copy; 2026 Bitcoin Tracker. Tüm hakları saklıdır.
+            </div>
+            <div class="footer-links">
+                <a href="mailto:proventuspro@protonmail.com">Destek</a>
+                <a href="guides.html">Rehberler</a>
+                <a href="privacy.html">Gizlilik</a>
+                <a href="terms.html">Koşullar</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
