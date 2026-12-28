@@ -82,7 +82,7 @@ We may share limited data with service providers strictly to operate the app:
 - **Expo** and **Apple Push Notification service** (deliver push notifications).
 - **Exchanges you connect** (Bare Bitcoin, Firi, Binance, Coinbase or Kraken). The app calls them directly from your device with your API key. We are not in between.
 - **Apple** (in-app purchase processing).
-- **Market/network data providers** used by the app (for example CoinGecko, Coinbase, Yahoo Finance, Blockstream and mempool.space). They receive requests for public data, not your portfolio.
+- **Market/network data providers** used by the app (for example CoinGecko, Coinbase, Yahoo Finance, Bitstamp, Blockstream and mempool.space). They receive requests for public data, not your portfolio.
 
 We may disclose information if required by law.
 
