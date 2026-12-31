@@ -44,7 +44,7 @@
 
     <main class="container policy-content">
         <h1>Privacy Policy</h1>
-        <p><strong>Effective date:</strong> 2026-12-29<br>
+        <p><strong>Effective date:</strong> 2026-12-31<br>
             <strong>App:</strong> Bitcoin Tracker<br>
             <strong>Contact:</strong> proventuspro@protonmail.com
         </p>
@@ -58,11 +58,20 @@
         <h3>2.1 Data you enter</h3>
         <ul>
             <li>Portfolio transaction entries (amounts, prices, notes, timestamps).</li>
-            <li>Wallet addresses and extended public keys (xpub, ypub, zpub) you choose to track. Extended public keys
-                are stored only on your device. The app derives the wallet's addresses on the device and looks up
-                their balances and transactions at public block explorers (Blockstream and mempool.space). The
-                extended key itself is never sent anywhere. Extended public keys can only view a wallet, never spend
-                from it, and the app rejects private keys.</li>
+            <li>Wallet addresses, lists of addresses, extended public keys (xpub, ypub, zpub) and wallet descriptors,
+                including multisig wallets, that you choose to track. You can type, paste or scan them, or
+                open a wallet file, which is read on your device and not sent anywhere. Extended public keys
+                and descriptors are stored only on your device. The app derives the wallet's addresses on
+                the device and looks up their balances and transactions at public block explorers
+                (Blockstream and mempool.space), or only at your own server if you connect one. The extended
+                keys and descriptors themselves are never sent anywhere. They can only view a wallet, never
+                spend from it, and the app rejects private keys and recovery phrases.</li>
+            <li>The address of your own block explorer server, if you connect one. It is stored on your device, included in
+                backups you make, and used to look up your wallets. That server receives your wallets'
+                addresses and your IP address. Wallet lookups then do not go to Blockstream or
+                mempool.space.</li>
+            <li>Bitcoin loans you enter, labels, and label files you import or export. They stay on your device unless you
+                share a file or make a backup.</li>
             <li>Files you import, such as a CSV export from an exchange or a wallet. They are read on your device and
                 their rows become portfolio entries stored on your device. The file is not sent anywhere.</li>
             <li>Backup files you create in Settings. The app writes the backup on your device and you choose where to
@@ -108,16 +117,22 @@
                 RevenueCat app user identifier used to confirm your subscription.</li>
             <li>Only if you turn on a transaction alert: the transaction ID and the label you gave it. It is deleted
                 once the transaction confirms or you turn the alert off.</li>
-            <li>Only if you turn on payment alerts for a wallet: that wallet's address, or for an extended public key
-                the next few unused receive addresses, plus the wallet's name and the total amount ever received by
-                those addresses. The extended public key itself is never sent. They are deleted when you turn the
-                alert off.</li>
+            <li>Only if you turn on payment alerts for a wallet: that wallet's address, or for a wallet with several
+                addresses up to 20 of its receive addresses, plus the wallet's name and the total amount
+                received and sent by those addresses. Extended public keys and descriptors are never sent.
+                They are deleted when you turn the alert off.</li>
+            <li>Only if you turn on the cold storage alarm for a wallet: up to 10 of the wallet's addresses that hold
+                bitcoin, the wallet's name, a code that lets the server treat those addresses as one wallet,
+                and the total amount received and sent by those addresses. The app asks before it sends
+                them. The server looks them up at mempool.space, also if you use your own server in the app.
+                They are deleted when you turn the alarm off.</li>
             <li>Only if you turn on Whale Watch alerts: which listed wallets and companies you follow, and for an
                 address you add yourself, that address, the label you gave it and the smallest move worth an alert.
                 They are deleted when you turn the alert off or remove the address.</li>
         </ul>
-        <p>Portfolio transactions, extended public keys and balances are never sent to the alerts server, and wallet
-            addresses only as described above when you turn on payment alerts. Notifications are delivered through Expo's push service and Apple Push Notification service (iOS) or Firebase Cloud Messaging (Android), which
+        <p>Portfolio transactions, loans, extended public keys and descriptors are never sent to the alerts
+            server, and wallet addresses only as described above when you turn on payment alerts or the cold
+            storage alarm. Notifications are delivered through Expo's push service and Apple Push Notification service (iOS) or Firebase Cloud Messaging (Android), which
             receive the push token and the notification text.</p>
 
         <h3>2.5 Market/network data</h3>
@@ -162,7 +177,8 @@
 
         <h2>5. Data Storage and Retention</h2>
         <ul>
-            <li>Portfolio data, wallet addresses and extended public keys are stored only on your device.</li>
+            <li>Portfolio data, wallet addresses, extended public keys and descriptors are stored only on your device,
+                except the addresses you choose to have watched (section 2.4).</li>
             <li>Exchange API keys are stored in the iOS Keychain or Android Keystore-protected storage on your device until you remove the connection or
                 delete the app.</li>
             <li>Alert data is stored on your device. With notifications allowed, your alerts (and, for Hodler Pro,
@@ -181,7 +197,7 @@
             <li><strong>RevenueCat</strong> (subscription management).</li>
             <li><strong>Apple</strong> and <strong>Google</strong> (in-app purchase processing through the App Store and Google Play).</li>
             <li><strong>Cloudflare</strong> (hosts the alerts server for price alerts and the Hodler Pro daily brief,
-                weekly recap and indicator alerts).</li>
+                weekly recap, indicator alerts and on-chain alerts).</li>
             <li><strong>Expo</strong>, <strong>Apple Push Notification service</strong> and <strong>Firebase Cloud
                 Messaging</strong> (deliver push notifications).</li>
             <li><strong>Exchanges you connect</strong> (Bare Bitcoin, Firi, Binance, Coinbase or Kraken). The app calls
@@ -197,8 +213,7 @@
         <ul>
             <li>Delete local app data from in-app settings (where available) or by uninstalling the app.</li>
             <li>Disable notifications at the OS level.</li>
-            <li>Stop server-side alerts by turning off alerts, the Daily Market Brief, the Weekly Recap, transaction
-                alerts, wallet payment alerts and Whale Watch alerts in the app.</li>
+            <li>Stop server-side alerts by turning off alerts, the Daily Market Brief, the Weekly Recap, transaction alerts, wallet payment alerts, the cold storage alarm and Whale Watch alerts in the app.</li>
             <li>Remove an exchange connection at any time, and delete or revoke its API key at the exchange.</li>
             <li>Manage subscriptions in your Apple ID subscription settings (iOS) or in Google Play → Payments &amp; subscriptions (Android).</li>
         </ul>
