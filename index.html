@@ -5,20 +5,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bitcoin Tracker – Bitcoin-Only Price, Alerts and Portfolio for iPhone</title>
-    <meta name="description" content="A Bitcoin-only iPhone & Apple Watch app: TradingView charts, instant alerts, portfolio with real cost basis, sample portfolio preview, hardware wallet tracking via xpub, valuation models and Live Activities. No account.">
+    <meta name="description" content="A Bitcoin-only app for iPhone and Apple Watch: live price and charts, alerts, and a portfolio with your real cost basis. Watch hardware wallets, prepare your tax figures. No account.">
     <link rel="canonical" href="https://ugur93.github.io/BitcoinTrackerDocs/">
     <meta name="apple-itunes-app" content="app-id=6759337610">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Bitcoin Tracker">
     <meta property="og:title" content="Bitcoin Tracker – Bitcoin-Only Price, Alerts and Portfolio for iPhone">
-    <meta property="og:description" content="A Bitcoin-only iPhone & Apple Watch app: TradingView charts, instant alerts, portfolio with real cost basis, sample portfolio preview, hardware wallet tracking via xpub, valuation models and Live Activities. No account.">
+    <meta property="og:description" content="A Bitcoin-only app for iPhone and Apple Watch: live price and charts, alerts, and a portfolio with your real cost basis. Watch hardware wallets, prepare your tax figures. No account.">
     <meta property="og:url" content="https://ugur93.github.io/BitcoinTrackerDocs/">
     <meta property="og:image" content="https://ugur93.github.io/BitcoinTrackerDocs/img/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Bitcoin Tracker – Bitcoin-Only Price, Alerts and Portfolio for iPhone">
-    <meta name="twitter:description" content="A Bitcoin-only iPhone & Apple Watch app: TradingView charts, instant alerts, portfolio with real cost basis, sample portfolio preview, hardware wallet tracking via xpub, valuation models and Live Activities. No account.">
+    <meta name="twitter:description" content="A Bitcoin-only app for iPhone and Apple Watch: live price and charts, alerts, and a portfolio with your real cost basis. Watch hardware wallets, prepare your tax figures. No account.">
     <meta name="twitter:image" content="https://ugur93.github.io/BitcoinTrackerDocs/img/og-image.png">
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" type="image/png" href="img/favicon-64.png">
@@ -29,144 +29,254 @@
 <body>
     <header>
         <div class="container nav-container">
-            <a href="index.html" class="logo">
-                <span class="logo-icon">₿</span> Bitcoin Tracker
-            </a>
+            <a href="index.html" class="logo"><img src="img/icon-256.png" alt="" width="30" height="30"> Bitcoin Tracker</a>
             <nav>
                 <ul>
-                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#pro">Hodler Pro</a></li>
+                    <li><a href="#privacy">Privacy</a></li>
                     <li><a href="guides.html">Guides</a></li>
-                    <li><a href="privacy.html">Privacy</a></li>
-                    <li><a href="terms.html">Terms</a></li>
+                    <li><a href="#questions">Questions</a></li>
                 </ul>
             </nav>
+            <a class="nav-cta" href="https://apps.apple.com/app/id6759337610">Get the app</a>
         </div>
     </header>
 
     <main>
         <section class="hero">
+            <svg class="hero-chart" viewBox="0 0 1000 400" preserveAspectRatio="none" aria-hidden="true">
+                <defs><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7931a" stop-opacity=".2"/><stop offset="1" stop-color="#f7931a" stop-opacity="0"/></linearGradient></defs>
+                <line class="halving" x1="139.9" x2="139.9" y1="0" y2="400"/><line class="halving" x1="361.3" x2="361.3" y1="0" y2="400"/><line class="halving" x1="596.7" x2="596.7" y1="0" y2="400"/><line class="halving" x1="838.5" x2="838.5" y1="0" y2="400"/>
+                <polygon class="area" points="0,400 0.0,381.6 3.4,385.5 6.7,385.5 10.1,370.3 13.4,349.9 16.8,347.1 20.1,349.9 23.5,345.3 26.9,335.8 30.2,313.4 33.6,317.4 36.9,318.2 40.3,315.8 43.7,283.7 47.0,265.9 50.4,236.5 53.7,246.6 57.1,249.7 60.4,258.1 63.8,262.1 67.2,269.9 70.5,279.8 73.9,285.0 77.2,293.0 80.6,287.0 83.9,278.0 87.3,269.2 90.7,271.4 94.0,275.3 97.4,274.1 100.7,276.2 104.1,274.8 107.5,274.6 110.8,272.6 114.2,268.4 117.5,259.3 120.9,255.1 124.2,255.6 127.6,253.7 131.0,251.5 134.3,254.3 137.7,255.4 141.0,251.2 144.4,250.6 147.8,249.0 151.1,239.5 154.5,230.1 157.8,219.4 161.2,193.8 164.5,191.7 167.9,196.4 171.3,195.5 174.6,198.6 178.0,202.1 181.3,199.4 184.7,198.1 188.0,195.6 191.4,194.7 194.8,185.1 198.1,170.8 201.5,140.0 204.8,152.6 208.2,148.0 211.6,149.2 214.9,154.7 218.3,154.3 221.6,160.9 225.0,161.3 228.3,163.8 231.7,156.7 235.1,155.6 238.4,154.9 241.8,156.2 245.1,159.3 248.5,161.2 251.8,165.4 255.2,166.3 258.6,170.8 261.9,167.6 265.3,168.8 268.6,174.4 272.0,179.4 275.4,180.6 278.7,175.8 282.1,178.2 285.4,180.6 288.8,178.8 292.1,179.0 295.5,179.8 298.9,177.3 302.2,175.1 305.6,175.7 308.9,179.8 312.3,179.8 315.6,178.1 319.0,170.9 322.4,171.1 325.7,165.0 329.1,164.0 332.4,166.9 335.8,167.6 339.2,164.1 342.5,165.5 345.9,164.8 349.2,163.3 352.6,162.9 355.9,156.6 359.3,154.7 362.7,153.5 366.0,157.1 369.4,156.9 372.7,155.5 376.1,155.6 379.4,154.1 382.8,152.0 386.2,149.9 389.5,145.4 392.9,148.6 396.2,143.6 399.6,140.2 403.0,137.8 406.3,141.2 409.7,137.9 413.0,130.0 416.4,121.2 419.7,118.8 423.1,122.3 426.5,116.9 429.8,108.3 433.2,106.6 436.5,107.6 439.9,99.8 443.3,93.1 446.6,86.0 450.0,69.9 453.3,73.8 456.7,82.4 460.0,85.3 463.4,87.5 466.8,91.5 470.1,91.6 473.5,87.4 476.8,93.5 480.2,96.6 483.5,96.0 486.9,91.5 490.3,97.4 493.6,93.4 497.0,96.2 500.3,97.4 503.7,97.1 507.1,106.5 510.4,113.3 513.8,109.0 517.1,111.3 520.5,111.0 523.8,109.8 527.2,108.5 530.6,102.7 533.9,101.2 537.3,92.5 540.6,91.6 544.0,84.4 547.3,84.4 550.7,82.8 554.1,86.9 557.4,85.1 560.8,89.6 564.1,87.2 567.5,90.8 570.9,92.9 574.2,93.6 577.6,88.7 580.9,86.4 584.3,89.0 587.6,101.3 591.0,93.5 594.4,92.3 597.7,87.4 601.1,86.7 604.4,87.7 607.8,87.9 611.1,83.0 614.5,81.7 617.9,85.0 621.2,84.4 624.6,79.3 627.9,73.6 631.3,69.5 634.7,64.1 638.0,54.2 641.4,55.9 644.7,42.8 648.1,42.3 651.4,41.6 654.8,43.8 658.2,42.5 661.5,53.0 664.9,54.1 668.2,55.6 671.6,49.9 674.9,47.3 678.3,47.7 681.7,50.6 685.0,40.3 688.4,39.8 691.7,43.4 695.1,47.6 698.5,49.4 701.8,53.3 705.2,48.5 708.5,52.5 711.9,47.3 715.2,51.0 718.6,53.8 722.0,59.1 725.3,65.5 728.7,68.3 732.0,66.9 735.4,63.6 738.8,68.7 742.1,69.4 745.5,69.3 748.8,68.3 752.2,73.8 755.5,72.2 758.9,73.1 762.3,65.3 765.6,66.5 769.0,64.5 772.3,60.7 775.7,58.2 779.0,60.0 782.4,61.2 785.8,62.1 789.1,58.0 792.5,58.6 795.8,58.8 799.2,60.4 802.6,61.2 805.9,60.2 809.3,55.2 812.6,53.4 816.0,49.2 819.3,49.1 822.7,49.3 826.1,49.6 829.4,44.8 832.8,39.0 836.1,38.1 839.5,39.3 842.8,38.7 846.2,37.1 849.6,41.0 852.9,40.8 856.3,40.8 859.6,39.5 863.0,41.9 866.4,40.9 869.7,38.2 873.1,31.4 876.4,29.1 879.8,29.1 883.1,29.7 886.5,27.2 889.9,29.2 893.2,33.1 896.6,33.2 899.9,32.4 903.3,27.2 906.6,27.4 910.0,27.2 913.4,25.7 916.7,24.3 920.1,24.6 923.4,25.7 926.8,26.1 930.2,26.8 933.5,28.1 936.9,30.9 940.2,31.6 943.6,30.0 946.9,32.0 950.3,37.4 953.7,38.0 957.0,37.7 960.4,35.6 963.7,33.7 967.1,34.8 970.4,38.9 973.8,39.9 977.2,39.5 980.5,39.7 983.9,34.8 987.2,32.1 990.6,33.4 994.0,34.5 997.3,41.1 1000.0,46.9 1000,400"/>
+                <polyline class="price" points="0.0,381.6 3.4,385.5 6.7,385.5 10.1,370.3 13.4,349.9 16.8,347.1 20.1,349.9 23.5,345.3 26.9,335.8 30.2,313.4 33.6,317.4 36.9,318.2 40.3,315.8 43.7,283.7 47.0,265.9 50.4,236.5 53.7,246.6 57.1,249.7 60.4,258.1 63.8,262.1 67.2,269.9 70.5,279.8 73.9,285.0 77.2,293.0 80.6,287.0 83.9,278.0 87.3,269.2 90.7,271.4 94.0,275.3 97.4,274.1 100.7,276.2 104.1,274.8 107.5,274.6 110.8,272.6 114.2,268.4 117.5,259.3 120.9,255.1 124.2,255.6 127.6,253.7 131.0,251.5 134.3,254.3 137.7,255.4 141.0,251.2 144.4,250.6 147.8,249.0 151.1,239.5 154.5,230.1 157.8,219.4 161.2,193.8 164.5,191.7 167.9,196.4 171.3,195.5 174.6,198.6 178.0,202.1 181.3,199.4 184.7,198.1 188.0,195.6 191.4,194.7 194.8,185.1 198.1,170.8 201.5,140.0 204.8,152.6 208.2,148.0 211.6,149.2 214.9,154.7 218.3,154.3 221.6,160.9 225.0,161.3 228.3,163.8 231.7,156.7 235.1,155.6 238.4,154.9 241.8,156.2 245.1,159.3 248.5,161.2 251.8,165.4 255.2,166.3 258.6,170.8 261.9,167.6 265.3,168.8 268.6,174.4 272.0,179.4 275.4,180.6 278.7,175.8 282.1,178.2 285.4,180.6 288.8,178.8 292.1,179.0 295.5,179.8 298.9,177.3 302.2,175.1 305.6,175.7 308.9,179.8 312.3,179.8 315.6,178.1 319.0,170.9 322.4,171.1 325.7,165.0 329.1,164.0 332.4,166.9 335.8,167.6 339.2,164.1 342.5,165.5 345.9,164.8 349.2,163.3 352.6,162.9 355.9,156.6 359.3,154.7 362.7,153.5 366.0,157.1 369.4,156.9 372.7,155.5 376.1,155.6 379.4,154.1 382.8,152.0 386.2,149.9 389.5,145.4 392.9,148.6 396.2,143.6 399.6,140.2 403.0,137.8 406.3,141.2 409.7,137.9 413.0,130.0 416.4,121.2 419.7,118.8 423.1,122.3 426.5,116.9 429.8,108.3 433.2,106.6 436.5,107.6 439.9,99.8 443.3,93.1 446.6,86.0 450.0,69.9 453.3,73.8 456.7,82.4 460.0,85.3 463.4,87.5 466.8,91.5 470.1,91.6 473.5,87.4 476.8,93.5 480.2,96.6 483.5,96.0 486.9,91.5 490.3,97.4 493.6,93.4 497.0,96.2 500.3,97.4 503.7,97.1 507.1,106.5 510.4,113.3 513.8,109.0 517.1,111.3 520.5,111.0 523.8,109.8 527.2,108.5 530.6,102.7 533.9,101.2 537.3,92.5 540.6,91.6 544.0,84.4 547.3,84.4 550.7,82.8 554.1,86.9 557.4,85.1 560.8,89.6 564.1,87.2 567.5,90.8 570.9,92.9 574.2,93.6 577.6,88.7 580.9,86.4 584.3,89.0 587.6,101.3 591.0,93.5 594.4,92.3 597.7,87.4 601.1,86.7 604.4,87.7 607.8,87.9 611.1,83.0 614.5,81.7 617.9,85.0 621.2,84.4 624.6,79.3 627.9,73.6 631.3,69.5 634.7,64.1 638.0,54.2 641.4,55.9 644.7,42.8 648.1,42.3 651.4,41.6 654.8,43.8 658.2,42.5 661.5,53.0 664.9,54.1 668.2,55.6 671.6,49.9 674.9,47.3 678.3,47.7 681.7,50.6 685.0,40.3 688.4,39.8 691.7,43.4 695.1,47.6 698.5,49.4 701.8,53.3 705.2,48.5 708.5,52.5 711.9,47.3 715.2,51.0 718.6,53.8 722.0,59.1 725.3,65.5 728.7,68.3 732.0,66.9 735.4,63.6 738.8,68.7 742.1,69.4 745.5,69.3 748.8,68.3 752.2,73.8 755.5,72.2 758.9,73.1 762.3,65.3 765.6,66.5 769.0,64.5 772.3,60.7 775.7,58.2 779.0,60.0 782.4,61.2 785.8,62.1 789.1,58.0 792.5,58.6 795.8,58.8 799.2,60.4 802.6,61.2 805.9,60.2 809.3,55.2 812.6,53.4 816.0,49.2 819.3,49.1 822.7,49.3 826.1,49.6 829.4,44.8 832.8,39.0 836.1,38.1 839.5,39.3 842.8,38.7 846.2,37.1 849.6,41.0 852.9,40.8 856.3,40.8 859.6,39.5 863.0,41.9 866.4,40.9 869.7,38.2 873.1,31.4 876.4,29.1 879.8,29.1 883.1,29.7 886.5,27.2 889.9,29.2 893.2,33.1 896.6,33.2 899.9,32.4 903.3,27.2 906.6,27.4 910.0,27.2 913.4,25.7 916.7,24.3 920.1,24.6 923.4,25.7 926.8,26.1 930.2,26.8 933.5,28.1 936.9,30.9 940.2,31.6 943.6,30.0 946.9,32.0 950.3,37.4 953.7,38.0 957.0,37.7 960.4,35.6 963.7,33.7 967.1,34.8 970.4,38.9 973.8,39.9 977.2,39.5 980.5,39.7 983.9,34.8 987.2,32.1 990.6,33.4 994.0,34.5 997.3,41.1 1000.0,46.9"/>
+            </svg>
             <div class="container">
-                <h1>Bitcoin Tracker</h1>
-                <div class="subtitle">Price. Alerts. Portfolio.</div>
-                <p>A focused Bitcoin tracker for iPhone and Apple Watch: TradingView charts, instant alerts, a portfolio
-                    with real cost basis and redesigned analytics, plus watch-only hardware wallets. Try the full
-                    experience with an isolated sample portfolio before adding real trades — no altcoins, no account,
-                    and your portfolio stays on your device.</p>
-                <a class="store-badge" href="https://apps.apple.com/app/id6759337610"><img src="img/app-store-badge.svg" alt="Download on the App Store"></a>
-                <div class="android-note">Android version coming soon to Google Play</div>
-                <div class="hero-meta">Free for iPhone &amp; Apple Watch · English (US/UK), NO, DE, ES, TR · Hodler Pro unlocks the advanced tools</div>
-            </div>
-            <div class="shots" aria-label="App screenshots">
-                <img src="img/shot-01_price.jpg" alt="Live Bitcoin price chart with market signals" width="540" height="1169" loading="lazy">
-                <img src="img/shot-02_portfolio.jpg" alt="Portfolio with cost basis and profit" width="540" height="1169" loading="lazy">
-                <img src="img/shot-05_alerts.jpg" alt="Network fees and alerts" width="540" height="1169" loading="lazy">
-                <img src="img/shot-04_analytics.jpg" alt="Portfolio analytics" width="540" height="1169" loading="lazy">
-                <img src="img/shot-07_analysis.jpg" alt="Market analysis tools" width="540" height="1169" loading="lazy">
-                <img src="img/shot-09_privacy.jpg" alt="Watch-only addresses and Face ID lock" width="540" height="1169" loading="lazy">
+                <div class="hero-inner">
+                    <div class="hero-copy">
+                        <h1>Know where your bitcoin stands</h1>
+                        <p>The live price, alerts that reach you, and a portfolio with your real cost basis. Only Bitcoin, and no account to create.</p>
+                        <a class="store-badge" href="https://apps.apple.com/app/id6759337610"><img src="img/app-store-badge.svg" alt="Download on the App Store" width="162" height="54"></a>
+                        <div class="hero-meta">Free for iPhone and Apple Watch. Android is coming to Google Play.</div>
+                    </div>
+                    <div class="hero-phones">
+                        <div class="phone back"><img src="img/app-home.jpg" alt="Bitcoin price screen with the full price history" width="639" height="1391"></div>
+                        <div class="phone front"><img src="img/app-portfolio.jpg" alt="Portfolio screen with holdings, profit and every buy on a chart" width="639" height="1391"></div>
+                    </div>
+                </div>
+                <p class="chart-note">Bitcoin’s price since 2010 on a log scale. Dashed lines are halvings.</p>
             </div>
         </section>
 
-        <section class="features">
+        <section class="facts" aria-label="At a glance">
             <div class="container">
-                <h2 class="section-title">What You Can Do</h2>
-                <div class="grid">
-                    <div class="card">
-                        <div class="card-icon">📈</div>
-                        <h3>TradingView Charts &amp; Candles</h3>
-                        <p>Smooth pan and pinch-zoom across Bitcoin's full history back to 2010, candlestick view with
-                            15m–1W intervals, log scale, volume bars, moving averages, and multi-currency tracking.</p>
+                <dl>
+                    <div><dt>Bitcoin only</dt><dd>No altcoins to scroll past</dd></div>
+                    <div><dt>No account</dt><dd>Open it and start</dd></div>
+                    <div><dt>Watch-only</dt><dd>It cannot move your coins</dd></div>
+                    <div><dt>Five languages</dt><dd>EN, NO, DE, ES and TR</dd></div>
+                </dl>
+            </div>
+        </section>
+
+        <section class="section" id="features">
+            <div class="container">
+                <article class="feature">
+                    <div class="feature-media"><div class="phone"><img src="img/app-portfolio.jpg" alt="Portfolio screen with total holdings, profit and a chart of buys" width="639" height="1391" loading="lazy"></div></div>
+                    <div>
+                        <h3>Your real cost basis, not a guess</h3>
+                        <p>Add buys by hand, import a CSV from your exchange, or watch a wallet by its address. Fees and sales count too, so your profit is more than price times coins.</p>
+                        <ul>
+                            <li><span>First in, first out cost basis</span></li>
+                            <li><span>CSV import from Coinbase, Kraken, Binance, Firi and more</span></li>
+                            <li><span>Watch a hardware wallet with an xpub, ypub or zpub</span></li>
+                            <li><span>Exchange sync with a read-only key</span> <span class="tag">Pro</span></li>
+                        </ul>
                     </div>
-                    <div class="card">
-                        <div class="card-icon">🔔</div>
-                        <h3>Custom Price Alerts</h3>
-                        <p>Set up to 3 active price alerts for free with trigger history and background push delivery.
-                            Adjust, pause or reuse them in a tap.</p>
+                </article>
+                <article class="feature">
+                    <div class="feature-media"><div class="phone"><img src="img/app-alerts.jpg" alt="Alerts screen with two active price alerts" width="639" height="1391" loading="lazy"></div></div>
+                    <div>
+                        <h3>Alerts that arrive with the app closed</h3>
+                        <p>Pick a price and put the phone away. The server checks every minute and sends a push when it happens.</p>
+                        <ul>
+                            <li><span>Up to 3 active price alerts</span></li>
+                            <li><span>A short market brief every day, at your time</span></li>
+                            <li><span>Big daily moves, network fees and Mayer Multiple</span> <span class="tag">Pro</span></li>
+                            <li><span>A push when a watched wallet receives a payment</span> <span class="tag">Pro</span></li>
+                        </ul>
                     </div>
-                    <div class="card">
-                        <div class="card-icon">🐋</div>
-                        <h3>Whale Watch</h3>
-                        <p>Famous wallets, the biggest company treasuries and every transfer of 1,000 BTC or more. Add
-                            any address you want to watch.</p>
+                </article>
+                <article class="feature">
+                    <div class="feature-media"><div class="phone"><img src="img/app-explore.jpg" alt="Explore screen with questions about price, whales and ETFs" width="639" height="1391" loading="lazy"></div></div>
+                    <div>
+                        <h3>See whether the price is high or low</h3>
+                        <p>Explore starts with the question, then shows the chart. Compare today with Bitcoin’s own history, and see who is buying and moving coins.</p>
+                        <ul>
+                            <li><span>Whale Watch: known wallets and transfers of 1,000 BTC or more</span></li>
+                            <li><span>Network fees, block height and halving countdown</span></li>
+                            <li><span>Six valuation models in plain words</span> <span class="tag">Pro</span></li>
+                            <li><span>Daily flows for every US spot Bitcoin ETF</span> <span class="tag">Pro</span></li>
+                        </ul>
                     </div>
-                    <div class="card">
-                        <div class="card-icon">✨</div>
-                        <h3>Today in Brief</h3>
-                        <p>The day's market in a few lines on Home. On iPhones with Apple Intelligence it is written
-                            privately on the device.</p>
+                </article>
+                <article class="feature">
+                    <div class="feature-media"><div class="phone"><img src="img/app-tax-report.jpg" alt="Tax report with gains split by holding period" width="639" height="1391" loading="lazy"></div></div>
+                    <div>
+                        <h3>Tax figures ready for your return</h3>
+                        <p>Choose Germany, Norway, Czechia or the United States and get the year’s figures the way that country asks for them. They are estimates to help you prepare your return, not tax advice.</p>
+                        <ul>
+                            <li><span>Gains by holding period</span> <span class="tag">Pro</span></li>
+                            <li><span>Plan a sale and see the tax first</span> <span class="tag">Pro</span></li>
+                            <li><span>CSV or PDF for you or your accountant</span> <span class="tag">Pro</span></li>
+                        </ul>
                     </div>
-                    <div class="card">
-                        <div class="card-icon">🔗</div>
-                        <h3>Network &amp; UTXO Fee Planner</h3>
-                        <p>Check block height, mempool fees and halving progress, plus inspect watched wallet coins and
-                            compare spend costs across 1–50 sat/vB fee rates.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Also in the app</h2>
+                </div>
+                <div class="more">
+                    <div>
+                        <h3>Full history back to 2010</h3>
+                        <p>Line or candlestick charts, log scale, volume, moving averages and halving lines.</p>
                     </div>
-                    <div class="card">
-                        <div class="card-icon">💼</div>
-                        <h3>Portfolio &amp; Sample Mode</h3>
-                        <p>Track your stack via watch-only addresses or xpub/ypub/zpub, exchange CSV import, or manual
-                            entries with real FIFO cost basis — or explore a fictional sample
-                            portfolio first without saving a thing. Hide your figures with a 1-tap Privacy Eye.</p>
+                    <div>
+                        <h3>Home and Lock Screen widgets</h3>
+                        <p>Price, stack goal, halving and Moscow Time. The price can stay live in the Dynamic Island.</p>
                     </div>
-                    <div class="card">
-                        <div class="card-icon">📊</div>
-                        <h3>Redesigned Analytics &amp; Learn</h3>
-                        <p>Filter metrics by Returns, Bitcoin &amp; Cost, Risk, and Wallets &amp; Fees, flag possible
-                            duplicates and missing prices, export CSV/PDF, and tap Learn links on every card.</p>
+                    <div>
+                        <h3>Apple Watch</h3>
+                        <p>Price, your stack and the network on your wrist, with a way to hide your figures.</p>
                     </div>
-                    <div class="card">
-                        <div class="card-icon">⌚</div>
-                        <h3>Widgets, Live Activities &amp; Watch <span class="platform-tag">iPhone only</span></h3>
-                        <p>Home Screen &amp; Lock Screen widgets, Dynamic Island Live Activities, and a 3-page Apple
-                            Watch app with Wrist Privacy.</p>
+                    <div>
+                        <h3>News without repeats</h3>
+                        <p>The day’s top Bitcoin stories, each shown once, and why the price is moving on big days.</p>
+                    </div>
+                    <div>
+                        <h3>Your year in Bitcoin</h3>
+                        <p>How much you stacked and in how many months, on a card you can share.</p>
+                    </div>
+                    <div>
+                        <h3>Try it with example data</h3>
+                        <p>Open a made-up portfolio to see every screen before you add your own trades.</p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section class="philosophy">
-            <div class="container philosophy-content">
-                <h2>Why Bitcoin Tracker?</h2>
-                <p>Most crypto apps are cluttered. We designed a clear, focused tool for the only asset that matters to
-                    you.</p>
-                <ul>
-                    <li>No altcoin clutter or distractions.</li>
-                    <li>Tools designed specifically for Bitcoiners.</li>
-                    <li>Clean, simple interface.</li>
-                </ul>
+        <section class="section" id="pro">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Free or Hodler Pro</h2>
+                    <p>The free app is a complete tracker. Hodler Pro adds the deeper tools.</p>
+                </div>
+                <div class="table-wrap" tabindex="0" role="region" aria-label="Free and Hodler Pro compared">
+                    <table class="compare">
+                        <thead>
+                            <tr><td></td><th scope="col">Free</th><th scope="col" class="pro-word">Hodler Pro adds</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Price</th>
+                                <td data-label="Free">Live price and full history</td>
+                                <td data-label="Pro adds">Prices every second</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Portfolio</th>
+                                <td data-label="Free">By hand, CSV import or watched wallets, with FIFO cost basis</td>
+                                <td data-label="Pro adds">Exchange sync, recurring buys, several portfolios, and LIFO, HIFO or average cost</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Alerts</th>
+                                <td data-label="Free">3 active price alerts and a daily brief</td>
+                                <td data-label="Pro adds">More price alerts, market and fee alerts, wallet payments, whale moves and a weekly recap</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Research</th>
+                                <td data-label="Free">Market signals, Whale Watch, network and news</td>
+                                <td data-label="Pro adds">Valuation models, ETF flows, cycles, macro and mining</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Analytics and tax</th>
+                                <td data-label="Free">Holdings, profit and goal</td>
+                                <td data-label="Pro adds">Returns, risk and break-even price, plus the tax report with CSV and PDF</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="note">Hodler Pro is monthly, yearly or a single payment for life. The app shows the price in your currency before you confirm, and you can cancel a subscription at any time in your store account.</p>
             </div>
         </section>
 
-        <section class="features">
+        <section class="section" id="privacy">
             <div class="container">
-                <h2 class="section-title">Guides</h2>
+                <div class="section-head">
+                    <h2>Your stack is your business</h2>
+                    <p>Your portfolio is kept on your phone. This is what leaves it, and when.</p>
+                </div>
+                <div class="split">
+                    <div class="panel">
+                        <h3>Stays on your phone</h3>
+                        <ul>
+                            <li><strong>Your trades,</strong> what you paid, and your profit</li>
+                            <li><strong>Notes, labels and goals</strong></li>
+                            <li><strong>Exchange keys,</strong> kept in the phone’s secure storage</li>
+                            <li><strong>Face ID or passcode lock,</strong> if you turn it on</li>
+                        </ul>
+                    </div>
+                    <div class="panel">
+                        <h3>Leaves it when you use the feature</h3>
+                        <ul>
+                            <li><strong>Watched wallets:</strong> addresses are looked up at Blockstream and mempool.space</li>
+                            <li><strong>Alerts:</strong> your alert settings go to our server, so a push can reach you</li>
+                            <li><strong>Payment alerts:</strong> the wallet’s name and addresses go there too, and are deleted when you turn it off</li>
+                            <li><strong>Exchange sync:</strong> your phone talks to the exchange directly</li>
+                        </ul>
+                    </div>
+                </div>
+                <p class="note"><a href="privacy.html">Read the full privacy policy</a></p>
+            </div>
+        </section>
+
+        <section class="section" id="guides">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Guides</h2>
+                    <p>Short explanations and calculators you can use without the app.</p>
+                </div>
                 <div class="grid">
-                    <a class="card" href="bitcoin-power-law.html">
-                        <div class="card-icon">📈</div>
+                    <a class="card" href="bitcoin-power-law.html" lang="en">
+                        <span class="card-lang">English</span>
                         <h3>Power law fair value</h3>
-                        <p>Today's model value and floor, with a free calculator.</p>
+                        <p>What the model says the price should be today, with a calculator.</p>
                     </a>
-                    <a class="card" href="mayer-multiple.html">
-                        <div class="card-icon">⚖️</div>
-                        <h3>Mayer Multiple</h3>
-                        <p>How stretched the price is against its 200-day average.</p>
+                    <a class="card" href="mayer-multiple.html" lang="en">
+                        <span class="card-lang">English</span>
+                        <h3>Mayer Multiple and Pi Cycle</h3>
+                        <p>How stretched the price is against its 200-day average, live.</p>
                     </a>
-                    <a class="card" href="track-hardware-wallet-xpub.html">
-                        <div class="card-icon">🔐</div>
+                    <a class="card" href="track-hardware-wallet-xpub.html" lang="en">
+                        <span class="card-lang">English</span>
                         <h3>Watch a hardware wallet</h3>
-                        <p>Track cold storage with an xpub, ypub or zpub.</p>
+                        <p>Follow cold storage from your phone with an xpub, ypub or zpub.</p>
                     </a>
                     <a class="card" href="bitcoin-skatt-norge.html" lang="nb">
-                        <div class="card-icon">🇳🇴</div>
+                        <span class="card-lang">Norsk</span>
                         <h3>Bitcoin i skattemeldingen</h3>
                         <p>Slik fører du formue, gevinst og tap for 2026.</p>
                     </a>
                     <a class="card" href="bitcoin-steuer-deutschland.html" lang="de">
-                        <div class="card-icon">🇩🇪</div>
+                        <span class="card-lang">Deutsch</span>
                         <h3>Bitcoin in der Steuererklärung</h3>
                         <p>Haltefrist, Freigrenze und Anlage SO für 2026.</p>
                     </a>
                     <a class="card" href="bitcoin-kar-zarar-hesaplama.html" lang="tr">
-                        <div class="card-icon">🇹🇷</div>
+                        <span class="card-lang">Türkçe</span>
                         <h3>Bitcoin takip ve kâr hesaplama</h3>
                         <p>Maliyet, komisyon ve FIFO, örnek hesaplama ile.</p>
                     </a>
@@ -174,102 +284,57 @@
             </div>
         </section>
 
-        <section class="pro-features">
-            <div class="container">
-                <h2 class="section-title">HODLER PRO <span class="pro-badge">PRO</span></h2>
-                <div class="grid">
-                    <div class="card">
-                        <div class="card-icon">✨</div>
-                        <h3>Ask Apple Intelligence <span class="platform-tag">iPhone only</span></h3>
-                        <p>A summary of the market, your portfolio, ETF flows, whales or the network, written privately
-                            on your iPhone.</p>
-                    </div>
-                    <div class="card">
-                        <div class="card-icon">🐋</div>
-                        <h3>Whale Alerts &amp; ETF Flows</h3>
-                        <p>A push when a followed wallet moves coins or a company changes its holdings, plus daily flows
-                            for every US spot Bitcoin ETF.</p>
-                    </div>
-                    <div class="card">
-                        <div class="card-icon">🏦</div>
-                        <h3>Exchange Sync</h3>
-                        <p>Connect Bare Bitcoin, Firi, Binance, Coinbase or Kraken with a read-only key and your trades
-                            stay up to date in your portfolio.</p>
-                    </div>
-                    <div class="card">
-                        <div class="card-icon">🔁</div>
-                        <h3>Recurring Buys</h3>
-                        <p>Repeat a buy weekly, every two weeks or monthly at each day's price, with past dates filled
-                            in. Track more than one portfolio.</p>
-                    </div>
-                    <div class="card">
-                        <div class="card-icon">📐</div>
-                        <h3>My Buys Overlay &amp; Saved Views</h3>
-                        <p>Plot your recorded buys and average cost directly on the main BTC price chart, and switch
-                            between Cycle Context, My Cost, or your own locally saved chart view in one tap.</p>
-                    </div>
-                    <div class="card">
-                        <div class="card-icon">🌓</div>
-                        <h3>Quant, Macro &amp; Cycles</h3>
-                        <p>6-year Total &amp; Ex-BTC Market Cap, Global M2 Liquidity, cycle analysis, monthly return
-                            heatmaps, and BTC vs S&amp;P 500, Nasdaq &amp; Gold correlations.</p>
-                    </div>
-                    <div class="card">
-                        <div class="card-icon">🔔</div>
-                        <h3>Unlimited &amp; Indicator Alerts</h3>
-                        <p>Push alerts even when the app is closed: price targets, 24h moves, Mayer Multiple, network
-                            fees, power-law trend, and Hash Ribbons.</p>
-                    </div>
-                    <div class="card">
-                        <div class="card-icon">📅</div>
-                        <h3>Weekly Stack Review &amp; Goal Pace</h3>
-                        <p>See what moved your stack over the last 7 days — separating BTC added and net contributions
-                            from price changes — plus a 90-day stacking-pace goal projection and Sunday market recap.</p>
-                    </div>
-                    <div class="card">
-                        <div class="card-icon">⚖️</div>
-                        <h3>Valuation Models</h3>
-                        <p>Power-law fair value, Mayer Multiple and Pi Cycle Top, with where the price sits today.</p>
-                    </div>
-                    <div class="card">
-                        <div class="card-icon">⛏️</div>
-                        <h3>Mining &amp; Lightning</h3>
-                        <p>Hash Ribbons, hashprice, and Lightning Network capacity and node counts.</p>
-                    </div>
-                    <div class="card">
-                        <div class="card-icon">🧾</div>
-                        <h3>12 Analytics Metrics &amp; Tax Export</h3>
-                        <p>Cumulative performance, TWR, max drawdown, volatility, break-even price, "what if"
-                            scenarios, FIFO/LIFO/HIFO/average cost basis, and realized gains by year as CSV or PDF.</p>
-                    </div>
-                    <div class="card">
-                        <div class="card-icon">🎨</div>
-                        <h3>App Icons <span class="platform-tag">iPhone only</span></h3>
-                        <p>Pick a Classic, Chart, Gauge, Gold or Mono icon for your Home Screen.</p>
-                    </div>
-                    <div class="card">
-                        <div class="card-icon">⚡</div>
-                        <h3>Faster Updates</h3>
-                        <p>Get data refresh speeds up to 1 second for live monitoring.</p>
-                    </div>
+        <section class="section" id="questions">
+            <div class="container faq-layout">
+                <div class="section-head">
+                    <h2>Questions</h2>
+                </div>
+                <div class="faq">
+                    <details>
+                        <summary>Is Bitcoin Tracker free?</summary>
+                        <p>Yes. The price, charts, portfolio, CSV import, wallet watching, widgets and three active price alerts are free. Hodler Pro is a paid upgrade: monthly, yearly or one payment for life. The app shows the price in your currency before you confirm.</p>
+                    </details>
+                    <details>
+                        <summary>Can it move my bitcoin?</summary>
+                        <p>No. Wallets are watch-only. The app never asks for a recovery phrase or private key, and it cannot send coins or trade.</p>
+                    </details>
+                    <details>
+                        <summary>Can I follow a hardware wallet?</summary>
+                        <p>Yes. Add an address, or the wallet’s xpub, ypub or zpub, and the app finds its balance and transactions. <a href="track-hardware-wallet-xpub.html">This guide shows how</a>.</p>
+                    </details>
+                    <details>
+                        <summary>Which exchanges can I connect?</summary>
+                        <p>Exchange sync, part of Hodler Pro, works with Bare Bitcoin, Firi, Binance, Coinbase and Kraken using a read-only key. For other exchanges you can import a CSV file for free.</p>
+                    </details>
+                    <details>
+                        <summary>Is there an Android version?</summary>
+                        <p>It is being tested now and is coming to Google Play. Live Activities, Apple Watch and Apple Intelligence are only on iPhone.</p>
+                    </details>
+                    <details>
+                        <summary>Which languages does it speak?</summary>
+                        <p>English, Norwegian, German, Spanish and Turkish. Change it under More in the app.</p>
+                    </details>
                 </div>
             </div>
         </section>
 
-        <section class="hero" style="padding:4rem 0 5rem">
+        <section class="closing">
             <div class="container">
-                <h2 class="section-title">Get Bitcoin Tracker</h2>
-                <a class="store-badge" href="https://apps.apple.com/app/id6759337610"><img src="img/app-store-badge.svg" alt="Download on the App Store"></a>
-                <div class="android-note">Android version coming soon to Google Play</div>
+                <div class="closing-app">
+                    <img src="img/icon-256.png" alt="" width="76" height="76" loading="lazy">
+                    <div>
+                        <h2>Start with your first buy</h2>
+                        <p>Free on the App Store. No account needed.</p>
+                    </div>
+                </div>
+                <a class="store-badge" href="https://apps.apple.com/app/id6759337610"><img src="img/app-store-badge.svg" alt="Download on the App Store" width="162" height="54"></a>
             </div>
         </section>
     </main>
 
     <footer>
         <div class="container footer-content">
-            <div class="copyright">
-                &copy; 2026 Bitcoin Tracker. All rights reserved.
-            </div>
+            <div class="copyright">&copy; 2026 Bitcoin Tracker. Not financial, investment or tax advice.</div>
             <div class="footer-links">
                 <a href="mailto:proventuspro@protonmail.com">Support</a>
                 <a href="guides.html">Guides</a>
